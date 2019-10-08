@@ -16,8 +16,9 @@ The recommended SKUs for a production environment are:
 * Notification: 1/hour * 24 hours/day * 31 days = 744/month
 * Delivery: 4/hour * 24 hours/day * 31 days = 2,976/month
 
-**Data storage:** 1 GB max
-**Provisioned throughput:** 600 RUs/s
+**Data storage:**
+* 1 GB max
+*Provisioned throughput of 600 RUs/s, shared across all collections
 
 ## Estimated cost
 
