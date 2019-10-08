@@ -7,7 +7,6 @@ To begin, you will need:
     * Azure Function
     * Cosmos DB
     * Application Insights
-* A team with the users who will be sending messages with this app. (You can add and remove team members later!)
 * A copy of the Celebrations app GitHub repo (https://github.com/OfficeDev/microsoft-teams-celebrations-app/). 
 
 > We recommend forking the Git repo, so that you have full control over when to take changes (and **which** changes) from the master repo into your own.
